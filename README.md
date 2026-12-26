@@ -1,6 +1,12 @@
 <h1 align="center">Hi 👋, I'm Tooba Iftikhar</h1>
 <h3 align="center">Computer Engineering student at UET Lahore | AI, Web & Software Development</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+</p>
+
 - 🔭 I’m currently working on [SignBridge (PSL to Urdu/English translator)](https://github.com/toobaIftikhar1/SignBridge) & [MedCare (Medicine Reminders)](https://github.com/toobaIftikhar1/MedCare)
 
 - 🌱 I’m currently learning **React,Node,Machine Learning,Express**
