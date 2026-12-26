@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tooba Iftikhar</h1>
 <h3 align="center">Computer Engineering student at UET Lahore | AI, Web & Software Development</h3>
 
-- 🔭 I’m currently working on [SignBridge (PSL to Urdu/English translator)](https://github.com/toobaIftikhar1/SignBridge)
-
-- I’m currently working on [MedCare (Medicine Reminders)](https://github.com/toobaIftikhar1/MedCare)
+- 🔭 I’m currently working on [SignBridge (PSL to Urdu/English translator)](https://github.com/toobaIftikhar1/SignBridge) & [MedCare (Medicine Reminders)](https://github.com/toobaIftikhar1/MedCare)
 
 - 🌱 I’m currently learning **React,Node,Machine Learning,Express**
 
