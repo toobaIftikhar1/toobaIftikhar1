@@ -10,7 +10,7 @@
 
 - 🔭 I’m currently working on [SignBridge (PSL to Urdu/English translator)](https://github.com/toobaIftikhar1/SignBridge) & [MedCare (Medicine Reminders)](https://github.com/toobaIftikhar1/MedCare)
 
-- 🌱 I’m currently learning **React,Node,Machine Learning,Express**
+- 🌱 I’m currently learning **React, Node, Machine Learning, Express**
 
 - 👨‍💻 All of my projects are available at [https://github.com/toobaIftikhar1?tab=repositories](https://github.com/toobaIftikhar1?tab=repositories)
 
