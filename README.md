@@ -6,7 +6,6 @@
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/UET-Lahore-0B6E4F?style=for-the-badge" alt="UET Lahore" />
 </p>
 
 - 🔭 I’m currently working on [SignBridge (PSL to Urdu/English translator)](https://github.com/toobaIftikhar1/SignBridge) & [MedCare (Medicine Reminders)](https://github.com/toobaIftikhar1/MedCare)
